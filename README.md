@@ -32,20 +32,7 @@ I like turning messy, manual processes into simple, tracked workflows, and I am 
 ## Tech Stack
 
 <div align="center">
-
-**Platform and Certifications**
-
-<img src="https://img.shields.io/badge/ServiceNow-CSA%20Certified-62D84E?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow CSA">
-<img src="https://img.shields.io/badge/ServiceNow-CAD%20Certified-62D84E?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow CAD">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" alt="Python, Java, C, JavaScript, HTML, CSS">
-
-**Data and Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub, VS Code">
-
+  <img src="tech_stack.svg" alt="Tech stack: ServiceNow, Python, Java, C, JavaScript, HTML, CSS, MySQL, Git, GitHub, VS Code" width="100%">
 </div>
 
 ## Projects
