@@ -1,16 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:7C3AED&height=220&section=header&text=Samerla%20Deekshith&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineering%20%7C%20AI%20%26%20ML%20%7C%20ServiceNow&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Header" />
-
-<a href="https://deekshithportfolio-three.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=ServiceNow+Certified+Application+Developer;Computer+Science+Engineering+(AI+%26+ML);Building+Practical+Web+Applications;Turning+Workflows+into+Products" alt="Typing animation" />
+<a href="https://samerladeekshith.github.io/live-banner/">
+  <img src="banner.svg" alt="Samerla Deekshith, ServiceNow Developer and AI/ML Builder" width="100%" />
 </a>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20ML)-4F46E5?style=flat-square" alt="Degree" />
 <img src="https://img.shields.io/badge/Vignan%20Institute-2023--2027-6D28D9?style=flat-square" alt="Institute" />
-<img src="https://img.shields.io/badge/ServiceNow-CSA%20%7C%20CAD-7C3AED?style=flat-square" alt="Certifications" />
 <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-312E81?style=flat-square" alt="Location" />
 
 <br/><br/>
@@ -32,16 +29,16 @@
 
 ## About
 
-I am a Computer Science and Engineering (AI & ML) student who enjoys turning real problems into working software. My work spans **enterprise application development on ServiceNow**, **interactive web applications**, and a growing foundation in **machine learning and NLP**.
+I am a pre-final-year Computer Science and Engineering (AI & ML) student who likes turning messy, manual processes into simple, tracked workflows. I am a **ServiceNow Certified System Administrator and Certified Application Developer**, and I build software alongside that.
 
-- **Software engineering:** Grounded in data structures and algorithms, OOP, DBMS, operating systems and computer networks.
+- **Software engineering:** Data structures and algorithms, OOP, DBMS, operating systems and computer networks.
 - **AI and ML:** Coursework foundation in artificial intelligence, machine learning and natural language processing.
-- **Full stack development:** Front-end applications with HTML, CSS, Tailwind CSS and JavaScript, supported by MySQL and MongoDB fundamentals.
-- **Product engineering mindset:** I care about requirements, architecture, data flow, testing and user acceptance, not only the code.
+- **Full stack development:** Web applications with HTML, CSS, Tailwind CSS and JavaScript, with MySQL and MongoDB fundamentals.
+- **Product engineering mindset:** Requirements, architecture, data flow, testing and user acceptance, not only code.
 
 ### Open To
 
-Entry-level **ServiceNow Developer** and **ServiceNow Administrator** roles, along with software engineering opportunities.
+Entry-level **ServiceNow Developer**, **ServiceNow Administrator** and software roles.
 
 ---
 
@@ -59,17 +56,16 @@ Entry-level **ServiceNow Developer** and **ServiceNow Administrator** roles, alo
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Databases" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Backend & Databases" />
 
 ### Cloud, DevOps & Tooling
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tooling" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Cloud, DevOps & Tooling" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/ServiceNow-Platform-4F46E5?style=for-the-badge" alt="ServiceNow" />
 <img src="https://img.shields.io/badge/Service%20Portal-Development-6D28D9?style=for-the-badge" alt="Service Portal" />
-<img src="https://img.shields.io/badge/GitHub%20Copilot-AI%20Assisted-7C3AED?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 
 </div>
 
@@ -79,11 +75,10 @@ Entry-level **ServiceNow Developer** and **ServiceNow Administrator** roles, alo
 
 | Domain | Proficiency | Details |
 |:---|:---:|:---|
-| **Artificial Intelligence** | Foundational | Core subject study and IBM SkillsBuild *Getting Started with Artificial Intelligence* |
-| **Machine Learning** | Foundational | Core subject in the B.Tech AI & ML curriculum |
-| **Natural Language Processing** | Foundational | Core subject in the B.Tech AI & ML curriculum |
+| **Artificial Intelligence** | Foundational | Core subject and IBM SkillsBuild *Getting Started with AI* |
+| **Machine Learning** | Foundational | Core subject; restaurant popularity prediction project |
+| **Natural Language Processing** | Foundational | Core subject |
 | **Data Analytics** | Foundational | Deloitte Data Analytics Job Simulation |
-| **Python** | Developing | Primary language for AI and ML learning |
 
 ---
 
@@ -94,18 +89,18 @@ Entry-level **ServiceNow Developer** and **ServiceNow Administrator** roles, alo
 
 <br/>
 
-A custom ServiceNow application for raising and managing employee workplace issues through a dedicated Service Portal.
+A custom ServiceNow application for raising and tracking employee issues through a Service Portal.
 
 | Attribute | Detail |
 |:---|:---|
 | **Stack** | ServiceNow, Custom Tables, Record Producer, UI Policies, Service Portal, Custom Widgets |
 | **Scale** | End-to-end application with its own data model and portal |
 | **Performance** | Dynamic form behavior through UI Policies and field dependencies |
-| **Security** | Structured, controlled issue intake through a Record Producer |
-| **Impact** | Gives employees a single, consistent channel to report workplace issues |
-| **Repository** | [View repositories](https://github.com/SamerlaDeekshith?tab=repositories) |
+| **Security** | Structured issue intake through a Record Producer |
+| **Impact** | A single, consistent channel to report workplace issues |
+| **Repository** | [Employee-Raise-Issue](https://github.com/SamerlaDeekshith/Employee-Raise-Issue) |
 
-I designed custom tables and fields to model workplace issues, configured a Record Producer for structured submission and built custom widgets for the portal experience. The work was tested and documented with requirements, architecture, data flow and UAT artifacts.
+I designed custom tables and fields, configured a Record Producer for submission and built custom widgets for the portal. The work was tested and documented with requirements, architecture, data flow and UAT artifacts.
 
 </details>
 
@@ -119,33 +114,47 @@ A web application that makes algorithm behavior visible, one step at a time.
 | Attribute | Detail |
 |:---|:---|
 | **Stack** | HTML, Tailwind CSS, JavaScript |
-| **Scale** | 15+ algorithms across four categories |
+| **Scale** | 15+ algorithms |
 | **Performance** | Step-by-step visualization with complexity analysis |
 | **Security** | Not a primary concern for this learning tool |
-| **Impact** | Helps learners connect algorithm theory with execution |
+| **Impact** | Connects algorithm theory with execution |
 | **Repository** | [View repositories](https://github.com/SamerlaDeekshith?tab=repositories) |
 
-The playground covers sorting, searching, pathfinding and dynamic programming. Each visualization is interactive and paired with complexity analysis, so users can compare approaches as they run.
+Covers sorting, searching, pathfinding and dynamic programming, with interactive visualizations paired with complexity analysis.
 
 </details>
 
 <details>
-<summary><b>Campus Navigation System</b> &nbsp;|&nbsp; Voice-guided wayfinding</summary>
+<summary><b>Campus Navigation System with Text-to-Speech</b> &nbsp;|&nbsp; Voice-guided wayfinding</summary>
 
 <br/>
 
-A navigation web application that guides users through a five-floor campus building with spoken directions.
+A navigation web application with spoken directions across a five-floor building.
 
 | Attribute | Detail |
 |:---|:---|
 | **Stack** | HTML, CSS, JavaScript, Web Speech API |
 | **Scale** | Route mapping across five floors |
-| **Performance** | Voice guidance delivered directly in the browser |
+| **Performance** | Voice guidance directly in the browser |
 | **Security** | Not a primary concern for this academic project |
-| **Impact** | Makes indoor wayfinding more accessible through audio instructions |
+| **Impact** | Makes indoor wayfinding more accessible |
 | **Repository** | [View repositories](https://github.com/SamerlaDeekshith?tab=repositories) |
 
-I mapped routes across the building and integrated the Web Speech API so that users can follow navigation instructions by listening as well as reading.
+I mapped routes across the building and integrated the Web Speech API so users can follow directions by listening.
+
+</details>
+
+<details>
+<summary><b>Restaurant Analytics and Popularity Prediction System</b> &nbsp;|&nbsp; Data analytics and ML</summary>
+
+<br/>
+
+Data analytics and popularity prediction for restaurants.
+
+| Attribute | Detail |
+|:---|:---|
+| **Focus** | Data analytics, prediction |
+| **Repository** | [View repositories](https://github.com/SamerlaDeekshith?tab=repositories) |
 
 </details>
 
@@ -157,9 +166,7 @@ I mapped routes across the building and integrated the Web Speech API so that us
 
 **Aug 2026 – Sep 2026** &nbsp;·&nbsp; In collaboration with SmartBridge
 
-A 60-hour industry-integrated program focused on workflow automation and low-code application development.
-
-**Scope of work**
+A 60-hour industry-integrated program in workflow automation and low-code development.
 
 - Completed 60 hours of learning in workflow automation and low-code technologies
 - Worked on a Movie Ticket Booking System as the internship project
@@ -175,10 +182,10 @@ A 60-hour industry-integrated program focused on workflow automation and low-cod
 
 | Recognition | Details |
 |:---:|:---:|
-| **ServiceNow Certified Application Developer** | Earned July 2026 |
-| **ServiceNow Certified System Administrator** | Earned June 2026 |
-| **Pega National Internship Program** | 60-hour program completed, 2026 |
-| **Deloitte Data Analytics Job Simulation** | Completed June 2026 |
+| **ServiceNow Certified Application Developer** | July 2026 |
+| **ServiceNow Certified System Administrator** | June 2026 |
+| **Pega National Internship Program** | 60 hours completed, 2026 |
+| **Deloitte Data Analytics Job Simulation** | June 2026 |
 
 </div>
 
@@ -199,7 +206,7 @@ A 60-hour industry-integrated program focused on workflow automation and low-cod
 
 ### Deloitte
 
-<img src="https://img.shields.io/badge/Data%20Analytics%20Job%20Simulation-June%202026-312E81?style=for-the-badge" alt="Deloitte Data Analytics" />
+<img src="https://img.shields.io/badge/Data%20Analytics%20Job%20Simulation-June%202026-312E81?style=for-the-badge" alt="Deloitte" />
 
 </div>
 
@@ -209,7 +216,7 @@ A 60-hour industry-integrated program focused on workflow automation and low-cod
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Deekshiths09/"><img src="https://img.shields.io/badge/LeetCode-Deekshiths09-4F46E5?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="https://leetcode.com/u/Deekshiths09/"><img src="https://img.shields.io/badge/LeetCode-Deekshiths09-4F46E5?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode-Deekshiths09" /></a>
 
 </div>
 
@@ -219,7 +226,7 @@ A 60-hour industry-integrated program focused on workflow automation and low-cod
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SamerlaDeekshith&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6366F1&text_color=C9D1D9" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SamerlaDeekshith&show_icons=true&icon_color=6366F1&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamerlaDeekshith&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="Top languages" />
 
 <br/>
@@ -264,22 +271,18 @@ A 60-hour industry-integrated program focused on workflow automation and low-cod
 
 ```yaml
 Learning:
-  - JavaScript
+  - ServiceNow GlideRecord scripting and ITSM
   - Data Structures and Algorithms
   - Machine Learning and NLP
-
 Building:
-  - ServiceNow custom applications
-  - Interactive web applications
-
+  - ServiceNow workflows and applications
+  - Software in Python and Java
 Exploring:
   - Workflow automation
-  - Low-code platforms
-
+  - Data analytics
 Open To:
-  - Entry-level ServiceNow Developer roles
-  - Entry-level ServiceNow Administrator roles
-  - Software engineering opportunities
+  - ServiceNow Developer and Administrator roles
+  - Entry-level software roles
 ```
 
 ---
